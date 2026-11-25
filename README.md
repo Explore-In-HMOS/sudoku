@@ -1,7 +1,7 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 
 # Sudoku
-Sudoku 6×6 is a HarmonyOS Next wearable app that delivers a classic Sudoku puzzle experience optimized for round watch screens.
+Sudoku 6×6 is a HarmonyOS wearable app that delivers a classic Sudoku puzzle experience optimized for round watch screens.
 Users select a difficulty level (Easy, Medium, Hard), solve algorithmically generated 6×6 puzzles with unique solutions, and track their completion time. The app supports both touch input and digital crown rotation for number entry.
 # Preview
 
